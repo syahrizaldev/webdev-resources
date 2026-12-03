@@ -158,6 +158,7 @@
 | [Ackee](https://ackee.electerious.com)           | Self-hosted and privacy-friendly analytics for websites and web apps.                     | Free / Open source        |
 | [Vemetric](https://vemetric.com)                 | Privacy-focused analytics for website with simple tracking and real-time insights.        | Free / $5 per month       |
 | [Databuddy](https://databuddy.cc)                | Privacy-friendly analytics platform for tracking user behavior and conversion metrics.    | Free / $15 per month      |
+| [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics) | EU-hosted website analytics with cookieless page views, custom events and conversion goals. | Free / €14 per month |
 
 ## Payments
 
