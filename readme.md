@@ -413,6 +413,7 @@
 | [Tailus](https://ui.tailus.io)             | Open-source components and templates built on Tailwind CSS for web applications.             | Free / Open source |
 | [Reshaped](https://reshaped.so)            | React UI component library with a focus on accessibility and customization.                  | Free / Open source |
 | [Basecoat](https://basecoatui.com)         | React UI library for building accessible and composable user interfaces.                     | Free / Open source |
+| [Gelatin UI](https://gelatinui.com/) | React components and blocks installed individually through the shadcn CLI. | Freemium |
 
 ## Marketing Tools
 
