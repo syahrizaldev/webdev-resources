@@ -243,6 +243,7 @@
 | [Pagefind](https://pagefind.app)           | Static site search library that adds fast, client-side search to static websites.                                      | Free / Open source   |
 | [Sphinx](https://sphinxsearch.com)         | Open-source full-text search server designed for performance, relevance, and integration with SQL databases.           | Free / Open source   |
 | [Docsearch](https://docsearch.algolia.com) | Provides free search for documentation, integrating Algolia search technology into documentation sites.                | Free / Open source   |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents, useful for sales and go-to-market workflows. | Freemium |
 
 ## Charts
 
